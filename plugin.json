@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/anthropics/claude-code/main/plugin-schema.json",
+  "name": "voice-notifications",
+  "displayName": "Voice Notifications",
+  "version": "1.0.0",
+  "description": "Play voice notifications when Claude finishes a task or waits for input. Supports Thai and English voices on macOS.",
+  "author": "alone",
+  "license": "MIT",
+  "repository": "",
+  "platforms": ["darwin"],
+  "hooks": {
+    "SessionStart": ["hooks/session-start.sh"],
+    "Stop": ["hooks/done-speak.sh"],
+    "Notification": ["hooks/waiting-input.sh"]
+  }
+}
