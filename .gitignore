@@ -1,0 +1,36 @@
+# Debug logs
+*.log
+firebase-debug.log
+
+# Local settings (user-specific)
+*.local.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.classpath
+.settings/
+*.iml
+.eclipse/
+.buildpath
+.phpunit.result.cache
+nbproject/
+.history/
+.fleet/
+
+# Node modules (if added later)
+node_modules/
+
+# Claude Code local files
+.claude/
