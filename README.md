@@ -14,7 +14,7 @@ Play voice notifications when Claude finishes a task or waits for your input. Pe
 ### Option 1: Clone from GitHub
 ```bash
 cd ~/.claude/plugins
-git clone https://github.com/YOUR_USERNAME/voice-notifications.git
+git clone https://github.com/Endlessedwork/voice-notifications.git
 ```
 
 ### Option 2: Manual Installation
@@ -94,4 +94,4 @@ MIT License - Feel free to modify and share!
 
 ## Author
 
-Created by alone
+Created by Endlessedwork
